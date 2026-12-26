@@ -1,0 +1,376 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. This supplement verifies separation for all even multiplicities. The product asymptotics and the three cluster points are proved under the stated coupling and rate hypotheses. The identification of those hypotheses with the original probability model requires further work.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Tails / Dicyclic.Tails.q_pos"
+      lean: Dicyclic.Tails.q_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.P_pos"
+      lean: Dicyclic.Tails.P_pos
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.atom_nn"
+      lean: Dicyclic.Growth.atom_nn
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.int_unit"
+      lean: Dicyclic.Growth.int_unit
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.inner_nn"
+      lean: Dicyclic.Growth.inner_nn
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.inner_den"
+      lean: Dicyclic.Growth.inner_den
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.inner_num"
+      lean: Dicyclic.Growth.inner_num
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.inner_upper"
+      lean: Dicyclic.Growth.inner_upper
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.part_nn"
+      lean: Dicyclic.Growth.part_nn
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.part_upper"
+      lean: Dicyclic.Growth.part_upper
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.part_mono"
+      lean: Dicyclic.Growth.part_mono
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.part_ge"
+      lean: Dicyclic.Growth.part_ge
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.part_pos"
+      lean: Dicyclic.Growth.part_pos
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.center_unit"
+      lean: Dicyclic.Growth.center_unit
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.center_mul"
+      lean: Dicyclic.Growth.center_mul
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.sum_swap"
+      lean: Dicyclic.Growth.sum_swap
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.x_upper"
+      lean: Dicyclic.Growth.x_upper
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.base_nn"
+      lean: Dicyclic.Growth.base_nn
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.base_dom"
+      lean: Dicyclic.Growth.base_dom
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.reference_product"
+      lean: Dicyclic.Growth.reference_product
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.base_tilted"
+      lean: Dicyclic.Growth.base_tilted
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.err_nn"
+      lean: Dicyclic.Growth.err_nn
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.joint_est"
+      lean: Dicyclic.Growth.joint_est
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.actual_joint"
+      lean: Dicyclic.Growth.actual_joint
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.actual_close"
+      lean: Dicyclic.Growth.actual_close
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.ref_unit"
+      lean: Dicyclic.Growth.ref_unit
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.discrepancy"
+      lean: Dicyclic.Growth.discrepancy
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.point_est"
+      lean: Dicyclic.Growth.point_est
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.boxes"
+      lean: Dicyclic.Growth.boxes
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.approx_unit"
+      lean: Dicyclic.Growth.approx_unit
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.failure_box"
+      lean: Dicyclic.Growth.failure_box
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.failure_transfer"
+      lean: Dicyclic.Growth.failure_transfer
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.joint_rate"
+      lean: Dicyclic.Growth.joint_rate
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.embed_part"
+      lean: Dicyclic.Growth.embed_part
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.embed_dom"
+      lean: Dicyclic.Growth.embed_dom
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.part_tail"
+      lean: Dicyclic.Growth.part_tail
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.center_close"
+      lean: Dicyclic.Growth.center_close
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.translate"
+      lean: Dicyclic.Growth.translate
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.shift_right"
+      lean: Dicyclic.Growth.shift_right
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.shift_left"
+      lean: Dicyclic.Growth.shift_left
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.row_nn"
+      lean: Dicyclic.Growth.row_nn
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.row_mono"
+      lean: Dicyclic.Growth.row_mono
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.row_translate"
+      lean: Dicyclic.Growth.row_translate
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.shift_part"
+      lean: Dicyclic.Growth.shift_part
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.shift_center"
+      lean: Dicyclic.Growth.shift_center
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.tail_geom"
+      lean: Dicyclic.Growth.tail_geom
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.part_max"
+      lean: Dicyclic.Growth.part_max
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.deficit"
+      lean: Dicyclic.Growth.deficit
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.interior"
+      lean: Dicyclic.Growth.interior
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.lower_le"
+      lean: Dicyclic.Growth.lower_le
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.cut_unit"
+      lean: Dicyclic.Growth.cut_unit
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.approx_above"
+      lean: Dicyclic.Growth.approx_above
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.approx_below"
+      lean: Dicyclic.Growth.approx_below
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.squares"
+      lean: Dicyclic.Growth.squares
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.branch_le"
+      lean: Dicyclic.Growth.branch_le
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.geometric_mean"
+      lean: Dicyclic.Growth.geometric_mean
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.separation"
+      lean: Dicyclic.Growth.separation
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.ordered"
+      lean: Dicyclic.Growth.ordered
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.product_close"
+      lean: Dicyclic.Growth.product_close
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.code_close"
+      lean: Dicyclic.Growth.code_close
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.shift_equiv"
+      lean: Dicyclic.Growth.shift_equiv
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.two_parameter"
+      lean: Dicyclic.Growth.two_parameter
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.rate"
+      lean: Dicyclic.Growth.rate
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.external_rate"
+      lean: Dicyclic.Growth.external_rate
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.outside_error"
+      lean: Dicyclic.Growth.outside_error
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.all_rate"
+      lean: Dicyclic.Growth.all_rate
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.center_regular"
+      lean: Dicyclic.Growth.center_regular
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.code_regular"
+      lean: Dicyclic.Growth.code_regular
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.near"
+      lean: Dicyclic.Growth.near
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.pick"
+      lean: Dicyclic.Growth.pick
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.often_same"
+      lean: Dicyclic.Growth.often_same
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.occurs"
+      lean: Dicyclic.Growth.occurs
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.same_cluster"
+      lean: Dicyclic.Growth.same_cluster
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.cluster_iff"
+      lean: Dicyclic.Growth.cluster_iff
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.code_different"
+      lean: Dicyclic.Growth.code_different
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.cluster_all"
+      lean: Dicyclic.Growth.cluster_all
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.exactly_three"
+      lean: Dicyclic.Growth.exactly_three
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.parity_formula"
+      lean: Dicyclic.Growth.parity_formula
+      module: Solution
+      status: proved
+    - source: "Growth / Dicyclic.Growth.rate_formula"
+      lean: Dicyclic.Growth.rate_formula
+      module: Solution
+      status: proved
+    - source: "Consequences / Dicyclic.even_separated"
+      lean: Dicyclic.even_separated
+      module: Solution
+      status: proved
+    - source: "Consequences / Dicyclic.three_limits"
+      lean: Dicyclic.three_limits
+      module: Solution
+      status: proved
